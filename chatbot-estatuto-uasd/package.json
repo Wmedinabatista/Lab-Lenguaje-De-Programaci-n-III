@@ -1,0 +1,26 @@
+{
+  "name": "chatbot-estatuto-uasd",
+  "version": "1.0.0",
+  "description": "Chatbot de consulta sobre el Estatuto Orgánico de la Universidad Autónoma de Santo Domingo (UASD).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node services/pruebas.js",
+    "generar-base": "node services/generarBaseConocimiento.js"
+  },
+  "keywords": [
+    "uasd",
+    "chatbot",
+    "estatuto-organico",
+    "nodejs",
+    "ollama"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "pdf-parse": "1.1.1"
+  }
+}

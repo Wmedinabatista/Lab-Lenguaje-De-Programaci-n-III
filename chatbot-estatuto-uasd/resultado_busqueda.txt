@@ -1,0 +1,1104 @@
+﻿
+  documentos\fragmentos-estatuto.json:64:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:65:      "contenido": 
+"6 Estatuto Orgánico ÍNDICE PRESENTACIÓN .....................
+..............................................................
+.... 3 CAPÍTULO.1 ............................................
+................................................. 11 Artículo 
+1 ............................................................
+..................................... 11 Artículo 2 ..........
+..............................................................
+......................... 11 Artículo 3 ......................
+..............................................................
+............. 11 Artículo 4 ..................................
+..............................................................
+. 12 Artículo 5 ..............................................
+................................................... 12 
+Artículo 6 ...................................................
+.............................................. 12 Artículo 7 .
+..............................................................
+................................. 13 Artículo 8 ..............
+..............................................................
+....................."
+  documentos\fragmentos-estatuto.json:66:    },
+  documentos\fragmentos-estatuto.json:67:    {
+  documentos\fragmentos-estatuto.json:68:      "id": "6-2",
+  documentos\fragmentos-estatuto.json:85:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:86:      "contenido": 
+"Aprobado por el Claustro Mayor 7 Artículo 27 ................
+..............................................................
+................ 26 Artículo 28 ..............................
+..............................................................
+. 27 Artículo 29 .............................................
+.................................................. 28 
+Artículo 30 ..................................................
+............................................. 28 Artículo 31 .
+..............................................................
+.............................. 29 CAPÍTULO.V. ................
+..............................................................
+.............. 31 Artículo 32 ................................
+..............................................................
+. 31 Artículo 33 .............................................
+.................................................. 31 
+Artículo 34 ..................................................
+........................................... 32 CAPÍTULO.VI ...
+..............................................................
+..........................."
+  documentos\fragmentos-estatuto.json:87:    },
+  documentos\fragmentos-estatuto.json:88:    {
+  documentos\fragmentos-estatuto.json:89:      "id": "7-2",
+  documentos\fragmentos-estatuto.json:92:      
+"parteArticulo": 2,
+> documentos\fragmentos-estatuto.json:93:      "contenido": 
+"35 Artículo 35 ..............................................
+................................................. 35 Artículo 
+36 ...........................................................
+.................................... 35 Artículo 37 ..........
+..............................................................
+....................... 36 Artículo 38 .......................
+..............................................................
+....... 36 CAPÍTULO.VII: .....................................
+..................................................... 39 
+Artículo 39 ..................................................
+........................................... 39 Artículo 40 ...
+..............................................................
+............................. 39 Artículo 41 .................
+..............................................................
+............... 40 Artículo 42 ...............................
+..............................................................
+. 41 Artículo 43 .............................................
+................................................. 42 
+CAPÍTULO.VIII."
+  documentos\fragmentos-estatuto.json:94:    },
+  documentos\fragmentos-estatuto.json:95:    {
+  documentos\fragmentos-estatuto.json:96:      "id": "7-3",
+  documentos\fragmentos-estatuto.json:99:      
+"parteArticulo": 3,
+> documentos\fragmentos-estatuto.json:100:      "contenido": "
+..............................................................
+........................... 43 Artículo 44 ...................
+..............................................................
+.............. 43 Artículo 45 ................................
+..............................................................
+. 43 Artículo 46 .............................................
+.................................................. 43 
+Artículo 47 ..................................................
+............................................. 44 Artículo 48 .
+..............................................................
+............................... 44 CAPÍTULO.IX. ..............
+..............................................................
+............... 45 Artículo 49 ...............................
+..............................................................
+.. 45 Artículo 51 ............................................
+.................................................. 46 
+Artículo 52 ..................................................
+............................................. 46 CAPÍTULO.X ..
+..............................................................
+............................."
+  documentos\fragmentos-estatuto.json:101:    },
+  documentos\fragmentos-estatuto.json:102:    {
+  documentos\fragmentos-estatuto.json:103:      "id": "7-4",
+  documentos\fragmentos-estatuto.json:216:      "pagina": 11,
+> documentos\fragmentos-estatuto.json:217:      "articulo": 
+"ARTÍCULO 3",
+  documentos\fragmentos-estatuto.json:218:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:219:      "contenido": 
+"ARTÍCULO 3 La Universidad Autónoma de Santo Domingo es un 
+patrimonio social pú - blico de alto interés estratégico que 
+forma parte del Sistema Nacional de Educación Superior 
+Estatal, integrada por la Sede Central, Recintos, Centros y 
+Subcentros Universitarios, esparcidos en la geografía del 
+país"
+  documentos\fragmentos-estatuto.json:220:    },
+  documentos\fragmentos-estatuto.json:221:    {
+  documentos\fragmentos-estatuto.json:222:      "id": "12-1",
+  documentos\fragmentos-estatuto.json:223:      "pagina": 12,
+> documentos\fragmentos-estatuto.json:224:      "articulo": 
+"ARTÍCULO 3",
+  documentos\fragmentos-estatuto.json:225:      
+"parteArticulo": 1,
+  documentos\fragmentos-estatuto.json:226:      "contenido": 
+"12 Estatuto Orgánico y en el exterior, con centralización 
+normativa y descentralización operativa e interdependientes, 
+que se gestiona bajo el régimen de autonomía con 
+responsabilidad. Párrafo.- Los Centros Universitarios 
+existentes podrán alcanzar la ca - tegoría de Recintos de 
+acuerdo con su nivel de desarrollo académico, administrativo 
+y financiero, conforme a un reglamento que aprobará el 
+Consejo Universitario para tal fin."
+  documentos\fragmentos-estatuto.json:227:    },
+  documentos\fragmentos-estatuto.json:230:      "pagina": 12,
+> documentos\fragmentos-estatuto.json:231:      "articulo": 
+"ARTÍCULO 4",
+  documentos\fragmentos-estatuto.json:232:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:233:      "contenido": 
+"ARTÍCULO 4 El modelo educativo institucional de la 
+Universidad Autónoma de Santo Domingo está sustentado en la 
+docencia, la investigación y la extensión; busca fortalecer 
+el desarrollo de una conciencia crítica, el pensamiento 
+reflexivo y creativo, así como las demás funciones y 
+actividades que se requieren para el cumplimiento de su 
+misión."
+  documentos\fragmentos-estatuto.json:234:    },
+  documentos\fragmentos-estatuto.json:235:    {
+  documentos\fragmentos-estatuto.json:236:      "id": "12-3",
+  documentos\fragmentos-estatuto.json:498:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:499:      "contenido": 
+"ARTÍCULO 26 El Claustro Mayor es la autoridad máxima de la 
+Universidad Autónoma de Santo Domingo. Está integrado por el 
+personal académico en servi - cio activo a partir de la 
+categoría de Adscrito, los profesores meritísimos (activos o 
+jubilados), los delegados estudiantiles, en un treinta y tres 
+punto treinta y tres por ciento (33.33%) del total de los 
+miembros del Claustro. A ese conjunto se le agregan los 
+representantes del personal administrativo, en un dos por 
+ciento (2%) del total de miembros del organismo. Párrafo I.- 
+Los representantes estudiantiles en el Claustro Mayor y los 
+demás organismos de cogobierno, deben reunir, además de la 
+con - dición de no ser alumnos repitientes, la de haber 
+aprobado el 30% de los créditos de la carrera y tener un 
+índice académico acumulado de 80 puntos o más. Párrafo II.- 
+Cuando el Claustro Mayor sesione con la finalidad de elegir a 
+las máximas autoridades de la Universidad, su composición 
+estará integrada por el personal académico en servicio activo 
+a partir de la categoría de Adscrito, los profesores 
+meritísimos (activos o jubilados), los profesores ayudantes 
+con más de dos años en servicio activo en una"
+  documentos\fragmentos-estatuto.json:500:    },
+  documentos\fragmentos-estatuto.json:501:    {
+  documentos\fragmentos-estatuto.json:502:      "id": "26-1",
+  documentos\fragmentos-estatuto.json:540:      
+"parteArticulo": 2,
+> documentos\fragmentos-estatuto.json:541:      "contenido": 
+"En ausencia de los/las Vicerrectores/as, presidirá el 
+Claustro Mayor el/la decano/a de mayor antigüedad en el 
+servicio académico; c) conocer y pronunciarse sobre 
+situaciones extraordinarias que puedan afectar el normal 
+desenvolvimiento de la Universidad, motivadas por factores 
+internos o externos; d) decidir sobre la modificación del 
+Estatuto en lo concerniente a la Filo - sofía, Principios y 
+Fines de la Universidad, con el voto favorable de las dos 
+terceras partes (2/3) de sus miembros inscritos; e) crear y 
+suprimir, previa recomendación del Claustro Menor o del Conse 
+- jo Universitario, las Vicerrectorías y Facultades para el 
+mejor desarrollo de la Institución; f) decidir sobre los 
+demás asuntos que no han sido expresamente atri - buidos a 
+otra autoridad u organismo; y g) el Claustro Mayor puede ser 
+convocado por el Claustro Menor, el Con - sejo Universitario, 
+el/la Rector/a o por lo menos el veinte por ciento"
+  documentos\fragmentos-estatuto.json:542:    },
+  documentos\fragmentos-estatuto.json:543:    {
+  documentos\fragmentos-estatuto.json:544:      "id": "28-1",
+  documentos\fragmentos-estatuto.json:559:      "pagina": 28,
+> documentos\fragmentos-estatuto.json:560:      "articulo": 
+"ARTÍCULO 30",
+  documentos\fragmentos-estatuto.json:561:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:562:      "contenido": 
+"ARTÍCULO 30 El quórum requerido para que el Claustro Menor 
+pueda sesionar válida - mente en una primera convocatoria es 
+de no menos de un sesenta por ciento (60%) de sus miembros 
+inscritos. En caso de que el quórum no se completare dentro 
+de la hora siguiente de la señalada para la sesión, se hará 
+una segunda convocatoria, y para sesionar válidamente se 
+reque -"
+  documentos\fragmentos-estatuto.json:563:    },
+  documentos\fragmentos-estatuto.json:564:    {
+  documentos\fragmentos-estatuto.json:565:      "id": "29-1",
+  documentos\fragmentos-estatuto.json:566:      "pagina": 29,
+> documentos\fragmentos-estatuto.json:567:      "articulo": 
+"ARTÍCULO 30",
+  documentos\fragmentos-estatuto.json:568:      
+"parteArticulo": 1,
+  documentos\fragmentos-estatuto.json:569:      "contenido": 
+"Aprobado por el Claustro Mayor 29 rirá la presencia de más 
+de la mitad de sus miembros inscritos. Para la aprobación 
+válida de sus decisiones se requiere más de la mitad de los 
+votos depositados, salvo los casos en que este Estatuto 
+establezca una proporción distinta. Párrafo I.- El Claustro 
+Menor se reunirá ordinariamente al inicio de cada semestre 
+académico y extraordinariamente en los casos en que las atri 
+- buciones que le confiere este Estatuto lo requieran, 
+convocado por el/ la Rector/a, el Consejo Universitario o por 
+lo menos el veinte por ciento (20%), de sus miembros 
+inscritos. Párrafo II.- Las decisiones del Claustro Menor 
+podrán ser apeladas ante el Claustro Mayor a solicitud del 
+20% de sus integrantes."
+  documentos\fragmentos-estatuto.json:570:    },
+  documentos\fragmentos-estatuto.json:573:      "pagina": 29,
+> documentos\fragmentos-estatuto.json:574:      "articulo": 
+"ARTÍCULO 31",
+  documentos\fragmentos-estatuto.json:575:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:576:      "contenido": 
+"ARTÍCULO 31 Son atribuciones del Claustro Menor: a) decidir 
+sobre reformas al Estatuto Orgánico por el voto favorable de 
+las dos terceras partes (2/3) de sus miembros inscritos, a 
+excepción de aquellos aspectos que son reservados al Claustro 
+Mayor; b) proponerle al Claustro Mayor la supresión y 
+creación de las Vicerrecto - rías y Facultades, para el mejor 
+desenvolvimiento de la Universidad; c) conocer la memoria 
+anual que presentará el/la Rector/a; d) otorgar el título de 
+Doctor Honoris Causa a las personas merecedo - ras de tal 
+distinción por las obras que hayan realizado en favor del 
+progreso y la cultura del país y/o de la humanidad. La 
+solicitud debe ser motivada e ir al Consejo Universitario, 
+previa recomendación del Consejo Directivo de la Facultad 
+correspondiente; e) instruir al Consejo Universitario para 
+que ejecute los acuerdos y reso - luciones adoptadas por este 
+organismo;"
+  documentos\fragmentos-estatuto.json:577:    },
+  documentos\fragmentos-estatuto.json:578:    {
+  documentos\fragmentos-estatuto.json:579:      "id": "30-1",
+  documentos\fragmentos-estatuto.json:580:      "pagina": 30,
+> documentos\fragmentos-estatuto.json:581:      "articulo": 
+"ARTÍCULO 31",
+  documentos\fragmentos-estatuto.json:582:      
+"parteArticulo": 1,
+  documentos\fragmentos-estatuto.json:583:      "contenido": 
+"30 Estatuto Orgánico f) acusar, con el voto favorable de las 
+dos terceras partes (2/3), ante el Claustro Mayor al Rector o 
+a los Vicerrectores si faltaren gravemente al cumplimiento de 
+sus deberes y observaren mala conducta notoria; g) aprobar el 
+Plan Estratégico de Desarrollo de la Institución y las políti 
+- cas del período de gobierno de las autoridades electas; h) 
+crear y suprimir Recintos, Centros y Subcentros a propuesta 
+del Conse - jo Universitario."
+  documentos\fragmentos-estatuto.json:584:    },
+  documentos\fragmentos-estatuto.json:594:      "pagina": 31,
+> documentos\fragmentos-estatuto.json:595:      "articulo": 
+"ARTÍCULO 32",
+  documentos\fragmentos-estatuto.json:596:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:597:      "contenido": 
+"ARTÍCULO 32 El Consejo Universitario lo componen, con 
+derecho a voz y voto, el Rector/a, quien lo presidirá, los 
+Vicerrectores/as, los Decanos/as, un representante de los 
+Recintos Universitarios, un representante de los Centros 
+Universitarios, los delegados/as estudiantiles, dos represen 
+- tantes del gremio profesoral, un representante del gremio 
+de los tra - bajadores/as de apoyo a las labores académicas. 
+La representación estudiantil será de un 33.33% de la 
+totalidad de los miembros del Consejo. El/la Secretario/a 
+General de la Universidad es el Secretario/a del Consejo, con 
+voz, pero sin voto. Párrafo.- La elección de la 
+representación estudiantil, profesoral y de los servidores de 
+apoyo a la labor académica será determinada a través de los 
+reglamentos correspondientes."
+  documentos\fragmentos-estatuto.json:598:    },
+  documentos\fragmentos-estatuto.json:599:    {
+  documentos\fragmentos-estatuto.json:600:      "id": "31-3",
+  documentos\fragmentos-estatuto.json:601:      "pagina": 31,
+> documentos\fragmentos-estatuto.json:602:      "articulo": 
+"ARTÍCULO 33",
+  documentos\fragmentos-estatuto.json:603:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:604:      "contenido": 
+"ARTÍCULO 33 El Consejo Universitario debe reunirse, 
+ordinariamente, dos veces al mes, convocado por el/la 
+Rector/a, y extraordinariamente, en todas las ocasiones en 
+que las atribuciones que le confiere este Estatuto lo 
+requieran, convocado por el/la Rector/a, por un/a 
+Vicerrector/a o por dos de sus miembros. Deliberará 
+válidamente con las dos terceras partes (2/3) de sus miembros 
+y adoptará sus acuerdos por la mayo - ría absoluta de los 
+presentes. En caso de empate, decidirá el voto de quien 
+presida la sesión."
+  documentos\fragmentos-estatuto.json:605:    },
+  documentos\fragmentos-estatuto.json:606:    {
+  documentos\fragmentos-estatuto.json:607:      "id": "32-1",
+  documentos\fragmentos-estatuto.json:608:      "pagina": 32,
+> documentos\fragmentos-estatuto.json:609:      "articulo": 
+"ARTÍCULO 33",
+  documentos\fragmentos-estatuto.json:610:      
+"parteArticulo": 1,
+  documentos\fragmentos-estatuto.json:611:      "contenido": 
+"32 Estatuto Orgánico"
+  documentos\fragmentos-estatuto.json:612:    },
+  documentos\fragmentos-estatuto.json:615:      "pagina": 32,
+> documentos\fragmentos-estatuto.json:616:      "articulo": 
+"ARTÍCULO 34",
+  documentos\fragmentos-estatuto.json:617:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:618:      "contenido": 
+"ARTÍCULO 34 Son atribuciones del Consejo Universitario: a) 
+aprobar y coordinar los planes de estudios y de 
+funcionamiento de las dis - tintas unidades académicas de la 
+Universidad, elaborados por los Consejos Directivos de las 
+Facultades y aprobados por la Asamblea de cada Facultad; b) 
+reglamentar y supervisar el desenvolvimiento de las 
+actividades admi - nistrativas y fiscalizar los ingresos y 
+gastos de la Institución; c) reglamentar todo lo referente a 
+matrículas, inscripciones, asistencia, exámenes, 
+investiduras, títulos y actos académicos de la Universidad; 
+d) aprobar las colaciones de estudios de acuerdo con las 
+normas internas de cada Facultad y declarar equivalencias de 
+estudios hechos en el extranjero, previa consideración de los 
+antecedentes de cada caso, las recomendaciones del Consejo 
+Directivo de la Facultad correspondiente y tomando en cuenta 
+los convenios con instituciones extranjeras; e) reglamentar 
+el régimen disciplinario de los profesores, empleados y 
+estudiantes."
+  documentos\fragmentos-estatuto.json:619:    },
+  documentos\fragmentos-estatuto.json:620:    {
+  documentos\fragmentos-estatuto.json:621:      "id": "32-3",
+  documentos\fragmentos-estatuto.json:622:      "pagina": 32,
+> documentos\fragmentos-estatuto.json:623:      "articulo": 
+"ARTÍCULO 34",
+  documentos\fragmentos-estatuto.json:624:      
+"parteArticulo": 2,
+  documentos\fragmentos-estatuto.json:625:      "contenido": 
+"Sin embargo, en caso de que la sanción contra uno o más 
+estudiantes sea impugnada por el máximo organismo 
+estudiantil, la decisión final corresponderá al Claustro 
+Menor; f) acusar ante el Claustro Mayor Universitario al/la 
+Rector/a o a los/las Vicerrectores/as, si faltaren en el 
+cumplimiento de sus deberes u ob - servaren mala conducta 
+notoria; g) fijar las tarifas de los derechos que deberán 
+pagar los estudiantes y graduandos de la Universidad por 
+concepto de matrícula, examen, expedición de títulos o por 
+cualesquiera otros motivos; h) nombrar los profesores, previo 
+cumplimiento de los requisitos estable - cidos por las 
+Facultades y los reglamentos que han sido aprobados por el 
+Consejo Universitario;"
+  documentos\fragmentos-estatuto.json:626:    },
+  documentos\fragmentos-estatuto.json:629:      "pagina": 33,
+> documentos\fragmentos-estatuto.json:630:      "articulo": 
+"ARTÍCULO 34",
+  documentos\fragmentos-estatuto.json:631:      
+"parteArticulo": 1,
+  documentos\fragmentos-estatuto.json:632:      "contenido": 
+"Aprobado por el Claustro Mayor 33 i) nombrar, con calidad de 
+meritísimos, a los profesores titulares de re - levante 
+labor, con un mínimo de diez años de docencia, previo informe 
+de la Asamblea de Facultad correspondiente. Los profesores 
+meritísi - mos serán investidos en un acto académico solemne 
+y podrán conti - nuar sirviendo a la Universidad; j) aprobar 
+la organización y reglamentación de nuevas Escuelas e Ins - 
+titutos, propuestas por los Consejos Directivos y las 
+Asambleas de Facultad, así como la reorganización, reforma o 
+supresión de esos organismos; k) reglamentar los requisitos 
+para que los profesores universitarios pue - dan optar por el 
+título de Maestro/a o Doctor/a en sus Facultades res - 
+pectivas; l) autorizar al Rector o Rectora y a los/las 
+Vicerrectores/as a dictar cátedras; m) fijar y ajustar, 
+dentro de los límites establecidos, en el presupuesto 
+universitario, las escalas de los sueldos y beneficios que 
+correspondan a los profesores, funcionarios y empleados de la 
+Universidad, confor - me a la naturaleza y cuantía de la 
+labor que rinda cada uno de ellos."
+  documentos\fragmentos-estatuto.json:633:    },
+  documentos\fragmentos-estatuto.json:636:      "pagina": 33,
+> documentos\fragmentos-estatuto.json:637:      "articulo": 
+"ARTÍCULO 34",
+  documentos\fragmentos-estatuto.json:638:      
+"parteArticulo": 2,
+  documentos\fragmentos-estatuto.json:639:      "contenido": 
+"La carrera administrativa tendrá como límite superior el 
+sueldo del Vicesecretario/a General; la carrera académica 
+tendrá como límite su - perior el sueldo del Profesor 
+Titular; y la gerencia académica tendrá como límite superior 
+el sueldo del Rector o Rectora; n) contratar los servicios de 
+extranjeros como profesores especiales, para dictar cátedras 
+por un período no mayor de un año, con derecho a renovar, si 
+fuere necesario, los contratos de acuerdo con el Estatuto y 
+reglamentos vigentes. Para la selección de esos profesores se 
+soli - citará la opinión favorable del Consejo Directivo de 
+la Facultad corres - pondiente; ñ) conocer del presupuesto 
+general de la Universidad y aprobarlo, previo informe de los 
+organismos técnicos correspondientes;"
+  documentos\fragmentos-estatuto.json:640:    },
+  documentos\fragmentos-estatuto.json:643:      "pagina": 34,
+> documentos\fragmentos-estatuto.json:644:      "articulo": 
+"ARTÍCULO 34",
+  documentos\fragmentos-estatuto.json:645:      
+"parteArticulo": 1,
+  documentos\fragmentos-estatuto.json:646:      "contenido": 
+"34 Estatuto Orgánico o) conocer de los reglamentos relativos 
+a los gastos presupuestales y aprobarlos; p) autorizar los 
+gastos extraordinarios; q) autorizar al/la Rector/a para que 
+actúe en justicia como demandante; r) resolver los conflictos 
+de competencia entre los distintos organismos universitarios; 
+s) conferir, por escrito, la representación de la Universidad 
+en los casos en que fuere necesario y en ocasión de misiones 
+en el exterior; t) representar a la Universidad y fijar su 
+posición frente a la sociedad y a la opinión pública; u) 
+sancionar la elección de los/as Directores/as de Escuelas e 
+institutos hecha por las Asambleas respectivas; v) nombrar a 
+los/as Directores/as de los organismos contemplados en el 
+artículo 22 de este Estatuto, por períodos de cuatro años, 
+previo co - nocimiento de los resultados de los concursos de 
+oposición realizados, excepto aquellos cargos que sean de 
+libre nombramiento; w) crear y suprimir cargos 
+administrativos y docentes, así como autorizar el 
+nombramiento de los funcionarios y empleados de la 
+Universidad, previo conocimiento de los resultados de los 
+concursos de oposición realizados."
+  documentos\fragmentos-estatuto.json:647:    },
+  documentos\fragmentos-estatuto.json:650:      "pagina": 34,
+> documentos\fragmentos-estatuto.json:651:      "articulo": 
+"ARTÍCULO 34",
+  documentos\fragmentos-estatuto.json:652:      
+"parteArticulo": 2,
+  documentos\fragmentos-estatuto.json:653:      "contenido": 
+"x) nombrar edificios, estructuras e instalaciones físicas en 
+general; y) modificar, por causa justificada y por petición 
+de la Asamblea de Facul - tad correspondiente, los jurados 
+examinadores nombrados por los/as Decanos/as o Directores/as 
+de unidades académicas."
+  documentos\fragmentos-estatuto.json:654:    },
+  documentos\fragmentos-estatuto.json:664:      "pagina": 35,
+> documentos\fragmentos-estatuto.json:665:      "articulo": 
+"ARTÍCULO 35",
+  documentos\fragmentos-estatuto.json:666:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:667:      "contenido": 
+"ARTÍCULO 35 La Rectoría está presidida por un Rector o 
+Rectora, que para ser elec - to (a) requiere ser dominicano 
+(a), mayor de edad, en pleno ejercicio de los derechos 
+civiles y políticos, académico (a) en servicio activo, con no 
+menos de diez (10) años de carrera académica, la cual se 
+inicia con la categoría de adscrito (a), tener grado de 
+maestro (a) o doctor (a) (PhD), y haber desempeñado alguna 
+función académica de dirección en la UASD. Párrafo.- El/la 
+Rector/a prestará juramento ante el Rector/a saliente o ante 
+quien sustituya válidamente a éste."
+  documentos\fragmentos-estatuto.json:668:    },
+  documentos\fragmentos-estatuto.json:669:    {
+  documentos\fragmentos-estatuto.json:670:      "id": "35-3",
+  documentos\fragmentos-estatuto.json:671:      "pagina": 35,
+> documentos\fragmentos-estatuto.json:672:      "articulo": 
+"ARTÍCULO 36",
+  documentos\fragmentos-estatuto.json:673:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:674:      "contenido": 
+"ARTÍCULO 36 El/la Rector/a es el máximo ejecutivo de la 
+Universidad y permanecerá en sus funciones cuatro (4) años. 
+Este período de tiempo regirá para todos los demás 
+funcionarios electos, y entrará en vigencia en las elecciones 
+del 2014. Parrafo I.- Ningún funcionario electo podrá 
+presentarse a la reelección en el período siguiente a su 
+mandato para la misma investidura. Parrafo II.- La 
+disposición contenida en el párrafo anterior se aplicará a 
+partir de los electos en febrero del 2014."
+  documentos\fragmentos-estatuto.json:675:    },
+  documentos\fragmentos-estatuto.json:676:    {
+  documentos\fragmentos-estatuto.json:677:      "id": "36-1",
+  documentos\fragmentos-estatuto.json:678:      "pagina": 36,
+> documentos\fragmentos-estatuto.json:679:      "articulo": 
+"ARTÍCULO 36",
+  documentos\fragmentos-estatuto.json:680:      
+"parteArticulo": 1,
+  documentos\fragmentos-estatuto.json:681:      "contenido": 
+"36 Estatuto Orgánico"
+  documentos\fragmentos-estatuto.json:682:    },
+  documentos\fragmentos-estatuto.json:685:      "pagina": 36,
+> documentos\fragmentos-estatuto.json:686:      "articulo": 
+"ARTÍCULO 37",
+  documentos\fragmentos-estatuto.json:687:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:688:      "contenido": 
+"ARTÍCULO 37 En caso de renuncia, destitución, jubilación, 
+muerte o impedimento defini - tivo del Rector o de la 
+Rectora, se procederá a una nueva elección dentro de los 
+treinta días de producida la vacante, por el resto del 
+período para el cual fue elegido. Durante ese lapso ejercerá 
+las funciones de Rector/a, interinamente, el Vicerrector/a 
+que obtenga el voto favorable de las dos terceras partes del 
+Consejo Universitario. Párrafo.- En los casos en que sea 
+necesario sustituir interinamente al Rector/a, el Consejo 
+Universitario escogerá a uno de los/as Vicerrectores/as."
+  documentos\fragmentos-estatuto.json:689:    },
+  documentos\fragmentos-estatuto.json:690:    {
+  documentos\fragmentos-estatuto.json:691:      "id": "36-3",
+  documentos\fragmentos-estatuto.json:692:      "pagina": 36,
+> documentos\fragmentos-estatuto.json:693:      "articulo": 
+"ARTÍCULO 38",
+  documentos\fragmentos-estatuto.json:694:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:695:      "contenido": 
+"ARTÍCULO 38 Son atribuciones del Rector o Rectora: a) velar 
+por el cumplimiento del Estatuto, de los reglamentos y 
+resolucio - nes del Claustro Mayor, Claustro Menor y Consejo 
+Universitario; b) presidir las sesiones del Claustro Mayor, 
+del Claustro Menor y del Con - sejo Universitario; c) 
+presidir de oficio, cuando lo considere oportuno, las 
+sesiones de las Comisiones y Grupos de Trabajo que no sean 
+organismos de gobierno y dependan directamente de la 
+autoridad del Claustro Mayor, Claustro Menor y Consejo 
+Universitario; d) representar a la Universidad y actuar por 
+ella como demandante o demandada en las acciones judiciales. 
+Para actuar en Justicia como demandante necesita la 
+autorización del Consejo Universitario; e) proponer al 
+Claustro Menor la concesión del título de Doctor Honoris 
+Causa, a solicitud de algún Consejo Directivo de Facultad; f) 
+delegar funciones cuando lo estime necesario y mantener 
+continua su - pervisión de la labor universitaria en todos 
+sus aspectos, cuidando"
+  documentos\fragmentos-estatuto.json:696:    },
+  documentos\fragmentos-estatuto.json:697:    {
+  documentos\fragmentos-estatuto.json:698:      "id": "37-1",
+  documentos\fragmentos-estatuto.json:699:      "pagina": 37,
+> documentos\fragmentos-estatuto.json:700:      "articulo": 
+"ARTÍCULO 38",
+  documentos\fragmentos-estatuto.json:701:      
+"parteArticulo": 1,
+  documentos\fragmentos-estatuto.json:702:      "contenido": 
+"Aprobado por el Claustro Mayor 37 de que los funcionarios, 
+los profesores, los estudiantes y el personal administrativo 
+cumplan sus respectivas obligaciones; g) autorizar, con su 
+firma y la del/la Tesorero/a, las transacciones financie - 
+ras de la Universidad, excepto las que, por acuerdo del 
+Consejo Universi - tario, fueren delegadas a otros 
+funcionarios u organismos. A falta de uno o de ambos 
+funcionarios, firmarán quienes los sustituyan legalmente; h) 
+disponer los gastos ordinarios, contemplados en el 
+presupuesto y de los extraordinarios aprobados por el Consejo 
+Universitario; i) resolver, de acuerdo con el Estatuto y los 
+reglamentos vigentes, los asuntos administrativos; j) nombrar 
+los encargados y empleados de los cargos de libre nombra - 
+miento; k) autorizar con su firma los diplomas, certificados 
+y otros documentos que otorgue el Consejo Universitario."
+  documentos\fragmentos-estatuto.json:703:    },
+  documentos\fragmentos-estatuto.json:706:      "pagina": 37,
+> documentos\fragmentos-estatuto.json:707:      "articulo": 
+"ARTÍCULO 38",
+  documentos\fragmentos-estatuto.json:708:      
+"parteArticulo": 2,
+  documentos\fragmentos-estatuto.json:709:      "contenido": 
+"Los títulos serán firmados, además, por el/la Decano/a o 
+el/la Director/a de la unidad académica correspon - diente, y 
+registrados por el/la Secretario/a General de la Universidad; 
+l) mantener informado al Consejo Universitario acerca de las 
+principales actividades de la Universidad; m) impulsar 
+iniciativas para el mejoramiento de la Institución; n) rendir 
+anualmente al Claustro Menor una Memoria sobre la labor de la 
+Universidad. En esta Memoria, propondrá, además, las mejoras 
+o reformas proyectadas; ñ) asumir cualquier función de 
+carácter administrativo no confiada a otro funcionario u 
+organismo; o) suspender a cualquier funcionario o empleado 
+administrativo por faltas graves, con obligación de someter 
+el caso, en el término de quince (15) días, al organismo 
+correspondiente para que sea conocido; y"
+  documentos\fragmentos-estatuto.json:710:    },
+  documentos\fragmentos-estatuto.json:713:      "pagina": 38,
+> documentos\fragmentos-estatuto.json:714:      "articulo": 
+"ARTÍCULO 38",
+  documentos\fragmentos-estatuto.json:715:      
+"parteArticulo": 1,
+  documentos\fragmentos-estatuto.json:716:      "contenido": 
+"38 Estatuto Orgánico p) llamar en auxilio la fuerza pública 
+en caso de que la seguridad personal de los universitarios y 
+universitarias y los bienes de la Institución se encuentren 
+en peligro."
+  documentos\fragmentos-estatuto.json:717:    },
+  documentos\fragmentos-estatuto.json:727:      "pagina": 39,
+> documentos\fragmentos-estatuto.json:728:      "articulo": 
+"ARTÍCULO 39",
+  documentos\fragmentos-estatuto.json:729:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:730:      "contenido": 
+"ARTÍCULO 39 La Universidad cuenta con cuatro 
+Vicerrectores/as, elegidos por el Claus - tro Mayor, quienes 
+deberán reunir las mismas condiciones requeridas para ser 
+Rector o Rectora y agotarán el mismo período que éste. Los/as 
+Vicerrectores/as son: Docente, de Investigación y Posgrado, 
+de Extensión y Administrativo. Asumen funciones contenidas en 
+este Estatuto y las que el /la Rector/a les asigne."
+  documentos\fragmentos-estatuto.json:731:    },
+  documentos\fragmentos-estatuto.json:732:    {
+  documentos\fragmentos-estatuto.json:733:      "id": "39-3",
+  documentos\fragmentos-estatuto.json:734:      "pagina": 39,
+> documentos\fragmentos-estatuto.json:735:      "articulo": 
+"ARTÍCULO 40",
+  documentos\fragmentos-estatuto.json:736:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:737:      "contenido": 
+"ARTÍCULO 40 Son funciones del Vicerrector/a Docente: a) 
+diseñar, en coordinación con las diferentes estructuras 
+docentes, las políticas relacionadas con la docencia, 
+presencial, semipresencial, vir - tual y a distancia, y 
+presentarlas al Consejo Universitario para su apro - bación; 
+b) mantener una supervisión y adecuación permanentes de los 
+progra - mas de la educación presencial, de la educación 
+semipresencial, de la educación virtual y a distancia en 
+general de los estudios de grado; c) velar por la 
+actualización del personal docente de la Institución; d) 
+tener un inventario e información actualizada de todos los 
+programas y resultados semestrales de la educación 
+presencial, de la educación virtual y a distancia en general 
+y otras modalidades de enseñanza de la Institución; e) 
+dirigir todos los asuntos relacionados con la docencia de 
+grado;"
+  documentos\fragmentos-estatuto.json:738:    },
+  documentos\fragmentos-estatuto.json:739:    {
+  documentos\fragmentos-estatuto.json:740:      "id": "40-1",
+  documentos\fragmentos-estatuto.json:741:      "pagina": 40,
+> documentos\fragmentos-estatuto.json:742:      "articulo": 
+"ARTÍCULO 40",
+  documentos\fragmentos-estatuto.json:743:      
+"parteArticulo": 1,
+  documentos\fragmentos-estatuto.json:744:      "contenido": 
+"40 Estatuto Orgánico f) presidir la Comisión de Asuntos 
+Docentes del Consejo Universitario; g) evaluar el desarrollo 
+de la docencia y los aspectos relativos a su nor - mal 
+desenvolvimiento; h) velar por el cumplimiento de la Carrera 
+Académica; i) presentar un informe al final de cada semestre 
+de la labor de su Vice - rrectoría; j) articular la docencia 
+con la investigación y la extensión; y k) cumplir con las 
+demás funciones asignadas por el Consejo Universitario o 
+el/la Rector/a."
+  documentos\fragmentos-estatuto.json:745:    },
+  documentos\fragmentos-estatuto.json:748:      "pagina": 40,
+> documentos\fragmentos-estatuto.json:749:      "articulo": 
+"ARTÍCULO 41",
+  documentos\fragmentos-estatuto.json:750:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:751:      "contenido": 
+"ARTÍCULO 41 Son funciones del Vicerrector/a de Investigación 
+y Posgrado: a) diseñar, en coordinación con las diferentes 
+estructuras de investi - gación y posgrado, las políticas 
+relacionadas con el área de Inves - tigación y posgrado y 
+presentarlas al Consejo Universitario para su aprobación; b) 
+presidir el Consejo General de Investigaciones Científicas y 
+el Consejo General de Posgrado; c) mantener actualizadas las 
+líneas de investigación, los programas y pro - yectos de 
+investigación, y los programas de cuarto nivel; d) mantener 
+intercambios con los organismos nacionales y extranjeros que 
+realizan investigación científica y posgrado; e) asegurar la 
+integración de la investigación con la docencia y la exten - 
+sión, proponiendo los instrumentos administrativos 
+correspondientes; f) difundir los resultados de las 
+investigaciones científicas y de las activi -"
+  documentos\fragmentos-estatuto.json:752:    },
+  documentos\fragmentos-estatuto.json:753:    {
+  documentos\fragmentos-estatuto.json:754:      "id": "41-1",
+  documentos\fragmentos-estatuto.json:755:      "pagina": 41,
+> documentos\fragmentos-estatuto.json:756:      "articulo": 
+"ARTÍCULO 41",
+  documentos\fragmentos-estatuto.json:757:      
+"parteArticulo": 1,
+  documentos\fragmentos-estatuto.json:758:      "contenido": 
+"Aprobado por el Claustro Mayor 41 dades de posgrado, y 
+presentar informes semestrales de su gestión; g) presidir la 
+Comisión de Investigación y Posgrado del Consejo Univer - 
+sitario; h) administrar el funcionamiento del Fondo General 
+Concursable para la Investigación de la Universidad, de 
+acuerdo al reglamento correspon - diente, y supervisar la 
+ejecución de otros fondos y programas de inves - tigación y 
+de posgrado; i) coordinar y ejecutar junto a los demás 
+Vicerrectores/as y Decanos/as los planes de especialización y 
+formación del cuarto nivel; j) gestionar el registro de 
+propiedad intelectual (patentes, creaciones, di - seños, 
+modelos de utilidad, derechos de autor y conexos, obtenciones 
+vegetales, circuitos integrados, entre otros); k) presentar 
+informes semestrales de su gestión; y l) cumplir con todas 
+las demás funciones asignadas por el Consejo Uni - versitario 
+o por el/la Rector/a."
+  documentos\fragmentos-estatuto.json:759:    },
+  documentos\fragmentos-estatuto.json:762:      "pagina": 41,
+> documentos\fragmentos-estatuto.json:763:      "articulo": 
+"ARTÍCULO 42",
+  documentos\fragmentos-estatuto.json:764:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:765:      "contenido": 
+"ARTÍCULO 42 Son funciones del Vicerrector/a de Extensión: a) 
+diseñar, en coordinación con las Facultades, Recintos y 
+Centros y las estructuras del área de extensión, los planes, 
+programas y las políticas de extensión para el conocimiento y 
+la aprobación del Consejo Univer - sitario; b) coordinar con 
+los organismos institucionales, los planes, programas y 
+actividades de extensión y servicio comunitario; c) presidir 
+el Consejo de Extensión y la Comisión de Extensión del 
+Consejo Universitario;"
+  documentos\fragmentos-estatuto.json:766:    },
+  documentos\fragmentos-estatuto.json:767:    {
+  documentos\fragmentos-estatuto.json:768:      "id": "42-1",
+  documentos\fragmentos-estatuto.json:769:      "pagina": 42,
+> documentos\fragmentos-estatuto.json:770:      "articulo": 
+"ARTÍCULO 42",
+  documentos\fragmentos-estatuto.json:771:      
+"parteArticulo": 1,
+  documentos\fragmentos-estatuto.json:772:      "contenido": 
+"42 Estatuto Orgánico d) mantener actualizados los recursos 
+de la Universidad en materia de extensión; e) articular la 
+extensión con la docencia y la investigación; f) presentar 
+informes semestrales de su gestión; y g) cumplir con todas 
+las demás funciones asignadas por el Consejo Uni - versitario 
+o el/la Rector/a."
+  documentos\fragmentos-estatuto.json:773:    },
+  documentos\fragmentos-estatuto.json:776:      "pagina": 42,
+> documentos\fragmentos-estatuto.json:777:      "articulo": 
+"ARTÍCULO 43",
+  documentos\fragmentos-estatuto.json:778:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:779:      "contenido": 
+"ARTÍCULO 43 Son funciones del Vicerrector/a 
+Administrativo/a: a) presentar al Consejo Universitario los 
+planes y programas relacionados con la elevación de la 
+capacidad del personal administrativo; b) supervisar los 
+planes de seguridad social del personal docente y ad - 
+ministrativo; c) supervisar las actividades administrativas 
+de la Universidad; d) presidir la Comisión de Asuntos 
+Administrativos del Consejo Universitario; e) coordinar las 
+labores de las dependencias del área administrativa; f) ser 
+el supervisor inmediato de todos los funcionarios 
+administrativos; g) velar por el cumplimiento de la Carrera 
+Administrativa; h) coordinar la elaboración del presupuesto 
+anual de la Institución, y pre - sentar informes, por lo 
+menos cada semestre de su ejecución; i) firmar los documentos 
+financieros que le autorice el Consejo Universita - rio o le 
+delegue el/la Rector/a; y j) cumplir con todas las demás 
+funciones asignadas por el Consejo Univer - sitario o el/la 
+Rector/a."
+  documentos\fragmentos-estatuto.json:780:    },
+  documentos\fragmentos-estatuto.json:781:    {
+  documentos\fragmentos-estatuto.json:782:      "id": "43-1",
+  documentos\fragmentos-estatuto.json:790:      "pagina": 43,
+> documentos\fragmentos-estatuto.json:791:      "articulo": 
+"ARTÍCULO 44",
+  documentos\fragmentos-estatuto.json:792:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:793:      "contenido": 
+"ARTÍCULO 44 La Universidad tendrá un/a Secretario/a General 
+y un/a Vicesecretario/a General. La designación del 
+Secretario/a General y del Vicesecretario/a General 
+corresponde al Consejo Universitario. El/la Secretario/a Gene 
+- ral permanecerá en sus funciones por el tiempo que dure el 
+período electivo, salvo que haya cometido faltas en sus 
+funciones que ameri - ten su destitución."
+  documentos\fragmentos-estatuto.json:794:    },
+  documentos\fragmentos-estatuto.json:795:    {
+  documentos\fragmentos-estatuto.json:796:      "id": "43-3",
+  documentos\fragmentos-estatuto.json:797:      "pagina": 43,
+> documentos\fragmentos-estatuto.json:798:      "articulo": 
+"ARTÍCULO 45",
+  documentos\fragmentos-estatuto.json:799:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:800:      "contenido": 
+"ARTÍCULO 45 Para ser Secretario/a General se requiere ser 
+dominicano/a, estar en pleno ejercicio de sus derechos 
+civiles y políticos, ser profesor de la Universidad y reunir 
+como mínimo, además, los siguientes requisitos: una formación 
+académica por lo menos de maestría, 8 años o más de carrera 
+académica y haber desempeñado algún cargo de dirección en la 
+Universidad."
+  documentos\fragmentos-estatuto.json:801:    },
+  documentos\fragmentos-estatuto.json:802:    {
+  documentos\fragmentos-estatuto.json:803:      "id": "43-4",
+  documentos\fragmentos-estatuto.json:804:      "pagina": 43,
+> documentos\fragmentos-estatuto.json:805:      "articulo": 
+"ARTÍCULO 46",
+  documentos\fragmentos-estatuto.json:806:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:807:      "contenido": 
+"ARTÍCULO 46 El cargo de Vicesecretario/a General será 
+ocupado por un/a servidor/a administrativo/a que sea 
+profesional y que haya ascendido de acuer - do con el 
+escalafón establecido en la Carrera Administrativa de la 
+Universidad."
+  documentos\fragmentos-estatuto.json:808:    },
+  documentos\fragmentos-estatuto.json:809:    {
+  documentos\fragmentos-estatuto.json:810:      "id": "44-1",
+  documentos\fragmentos-estatuto.json:811:      "pagina": 44,
+> documentos\fragmentos-estatuto.json:812:      "articulo": 
+"ARTÍCULO 46",
+  documentos\fragmentos-estatuto.json:813:      
+"parteArticulo": 1,
+  documentos\fragmentos-estatuto.json:814:      "contenido": 
+"44 Estatuto Orgánico"
+  documentos\fragmentos-estatuto.json:815:    },
+  documentos\fragmentos-estatuto.json:818:      "pagina": 44,
+> documentos\fragmentos-estatuto.json:819:      "articulo": 
+"ARTÍCULO 47",
+  documentos\fragmentos-estatuto.json:820:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:821:      "contenido": 
+"ARTÍCULO 47 Cuando coincidan en una misma persona las 
+calidades de profesor/a en servicio activo y Secretario/a 
+General o Vicesecretario/a General, éstos solamente podrán 
+tener docencia en las horas que no correspondan al horario de 
+trabajo en la Secretaría General de la Universidad."
+  documentos\fragmentos-estatuto.json:822:    },
+  documentos\fragmentos-estatuto.json:823:    {
+  documentos\fragmentos-estatuto.json:824:      "id": "44-3",
+  documentos\fragmentos-estatuto.json:825:      "pagina": 44,
+> documentos\fragmentos-estatuto.json:826:      "articulo": 
+"ARTÍCULO 48",
+  documentos\fragmentos-estatuto.json:827:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:828:      "contenido": 
+"ARTÍCULO 48 Son deberes y atribuciones del Secretario/a 
+General: a) preparar los asuntos y expedientes cuyo 
+conocimiento corresponda al Claustro Mayor, Claustro Menor y 
+al Consejo Universitario. Asistir a las sesiones de estos 
+organismos y redactar las actas, así como los acuer - dos que 
+se tomaren, excepto en los casos en que estos organismos 
+deleguen en uno o varios de sus miembros, en calidad de 
+Comisión Especial, la redacción de dichos acuerdos y actas; 
+b) recibir, distribuir y tramitar, previo conocimiento y 
+aprobación del Rec - tor o Rectora, la correspondencia de la 
+Universidad; c) mantener, en forma organizada y bajo su 
+vigilancia, los archivos de la Universidad; d) suscribir, 
+conjuntamente con el Rector o Rectora, las actas y los acuer 
+- dos del Claustro Mayor, Claustro Menor y del Consejo 
+Universitario, los títulos, certificados y otros documentos 
+que expida la Universidad; y e) cumplir con las demás 
+obligaciones que le asigne el Rector o el Consejo 
+Universitario. Párrafo: El/la Vicesecretario/a General 
+asumirá las funciones del Secretario/a General en caso de su 
+ausencia temporal."
+  documentos\fragmentos-estatuto.json:829:    },
+  documentos\fragmentos-estatuto.json:830:    {
+  documentos\fragmentos-estatuto.json:831:      "id": "44-4",
+  documentos\fragmentos-estatuto.json:832:      "pagina": 44,
+> documentos\fragmentos-estatuto.json:833:      "articulo": 
+"ARTÍCULO 48",
+  documentos\fragmentos-estatuto.json:834:      
+"parteArticulo": 2,
+  documentos\fragmentos-estatuto.json:835:      "contenido": 
+"En caso de au - sencia definitiva, el Consejo Universitario 
+designará un nuevo Secretario/a General para completar el 
+período."
+  documentos\fragmentos-estatuto.json:836:    },
+  documentos\fragmentos-estatuto.json:846:      "pagina": 45,
+> documentos\fragmentos-estatuto.json:847:      "articulo": 
+"ARTÍCULO 49",
+  documentos\fragmentos-estatuto.json:848:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:849:      "contenido": 
+"ARTÍCULO 49 La Asamblea de Facultad la constituyen: el/la 
+Decano/a, quien la presidirá, los profesores en servicio 
+activo pertenecientes a la Carrera Académica, profesores 
+meritísimos, activos y jubilados, y los delegados 
+estudiantiles. La representación estudiantil será del 33.33% 
+del total de los miembros de la Asamblea. Será convocada con 
+agenda específica por el/la Decano/a, el Consejo Directivo o 
+el 20% de sus integrantes. El/la Vicedecano/a hará las veces 
+de Secretario/a. Sin embargo, la composición de la Asamblea 
+Eleccionaria para elegir decanos y vicedecanos se regirá 
+conforme está establecido en el párrafo III del Artículo 26."
+  documentos\fragmentos-estatuto.json:850:    },
+  documentos\fragmentos-estatuto.json:851:    {
+  documentos\fragmentos-estatuto.json:852:      "id": "45-3",
+  documentos\fragmentos-estatuto.json:1177:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:1178:      "contenido": 
+"ARTÍCULO 80 El Profesor Meritísimo es aquel Profesor Titular 
+que, además de sobresalir en la docencia, la investigación y 
+la creación profesional, realiza una obra ejemplar, dentro y 
+fuera de la Universidad, en beneficio del progreso uni - 
+versitario y de la cultura nacional. La designación de 
+Profesor Meritísimo está sujeta a la disposición contenida en 
+el literal i) del Artículo 34 del presente Estatuto."
+  documentos\fragmentos-estatuto.json:1179:    },
+  documentos\fragmentos-estatuto.json:1180:    {
+  documentos\fragmentos-estatuto.json:1181:      "id": "60-4",
+  documentos\fragmentos-estatuto.json:1436:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:1437:      "contenido": 
+"ARTÍCULO 105 La representación estudiantil será igual a un 
+33.33% del total de los miembros del Claustro Mayor, del 
+Claustro Menor, del Consejo Universi - tario, las Asambleas y 
+Consejos Directivos de Facultad y cualquier otro organismo de 
+cogobierno. Párrafo: Cuando los organismos de cogobierno sean 
+convocados con la finalidad de elegir autoridades, la 
+representación estudiantil será igual al 5% del total de los 
+profesores."
+  documentos\fragmentos-estatuto.json:1438:    },
+  documentos\fragmentos-estatuto.json:1439:    {
+  documentos\fragmentos-estatuto.json:1440:      "id": "71-4",
+  documentos\fragmentos-estatuto.json:1527:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:1528:      "contenido": 
+"ARTÍCULO 113 La Universidad constituirá empresas de acuerdo 
+a la ley, con administra - ción separada de su estructura 
+administrativa, con la finalidad de generar recursos 
+financieros adicionales a los que reciba del Estado para 
+cumplir su misión. Párrafo.- El personal de estas empresas se 
+regirá por el Derecho labo - ral dominicano y no pertenecerá 
+a la Carrera Administrativa de la Univer - sidad. 
+Transitorio.- El personal de Carrera Administrativa que 
+trabaja actual - mente en las empresas universitarias y que 
+no permanezca en ellas se les reconocerán sus derechos."
+  documentos\fragmentos-estatuto.json:1529:    },
+  documentos\fragmentos-estatuto.json:1530:    {
+  documentos\fragmentos-estatuto.json:1531:      "id": "76-3",
+  documentos\fragmentos-estatuto.json:1730:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:1731:      "contenido": 
+"ARTÍCULO 132 Las vacantes de los puestos electivos que se 
+produzcan por fallecimiento, renuncia, enfermedad, 
+destitución o por otra causa, serán ocupadas inte - rinamente 
+por un período no mayor de 45 días laborables, con excepción 
+del/la Rector/a que se regirá por lo dispuesto en el artículo 
+37, plazo en que deberá convocarse a elecciones, siempre que 
+el tiempo faltante sea mayor de un (1) año; si el tiempo es 
+de un año o menos, el organismo a que pertenece el 
+funcionario hará la designación. La persona que resulta - re 
+elegida o designada ejercerá el cargo hasta que finalice el 
+período para el que fue elegida la persona titular a quien 
+sustituye."
+  documentos\fragmentos-estatuto.json:1732:    },
+  documentos\fragmentos-estatuto.json:1733:    {
+  documentos\fragmentos-estatuto.json:1734:      "id": "86-4",
+  documentos\fragmentos-estatuto.json:1975:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:1976:      "contenido": 
+"102 Glosario Aprobado representación de profesores/as, de 
+estudiantes y del personal admi - nistrativo, que tiene la 
+responsabilidad de normar, administrar y dar seguimiento a 
+todas las actividades de la Universidad. 21. Control 
+Administrativo: Es un componente de la Administración 
+universitaria, llevada a cabo por todos los niveles 
+directivos, para verificar, con indicadores cuanti - tativos 
+y cualitativos, el cumplimiento de los objetivos y las 
+diferentes aplicaciones financieras, de acuerdo a las reglas 
+institucionales. 22. Convalidación: Es el proceso mediante el 
+cual una Institución de Educación Superior, aplicando sus 
+propias reglamentaciones y las del Ministerio de Edu - cación 
+Superior, Ciencia y Tecnología, acepta como válidas las asig 
+- naturas cursadas y aprobadas por el estudiante en otra 
+institución de educación superior, con base en la 
+correspondencia entre calidad y número de créditos y el 
+contenido de las asignaturas a convalidar. 23. Crédito: 
+Unidad de valor asignado a los cursos en función de su peso 
+acadé - mico dentro de un Plan de Estudio."
+  documentos\fragmentos-estatuto.json:1977:    },
+  documentos\fragmentos-estatuto.json:1978:    {
+  documentos\fragmentos-estatuto.json:1979:      "id": 
+"102-2",
+  documentos\fragmentos-estatuto.json:1996:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:1997:      "contenido": 
+"104 Glosario Aprobado Los profesores meritísimos, y los 
+representantes de los profesores ayu - dantes, de los 
+estudiantes y de los servidores administrativos en las con - 
+diciones y proporciones que establece el Estatuto Orgánico. 
+30. Elegibles: Son los profesores en servicio activo que 
+cumplen con los requisitos es - tablecidos en el Estatuto 
+Orgánico y en el Reglamento para Elecciones de Autoridades 
+Universitarias para el cargo a que aspiran. 31. Empresas 
+Universitarias: Son unidades económicas que crea la 
+Universidad de acuerdo a la ley, con administración separada 
+de su estructura administrativa, con la finalidad de generar 
+recursos financieros adicionales a los que recibe del Estado, 
+para cumplir su misión. El personal de dichas unidades no 
+pertenece a la carrera administrativa de la UASD, por tanto, 
+se rigen por el derecho laboral dominicano. En las empresas 
+universitarias, la Institución no puede comprometer su 
+patrimonio inmobiliario. No caen en esta categoría las 
+unidades que aunque ofrezcan algún producto o servicio estan 
+vinculadas indisolublemente a las funciones de docen - cia, 
+investigación y extensión. 32."
+  documentos\fragmentos-estatuto.json:1998:    },
+  documentos\fragmentos-estatuto.json:1999:    {
+  documentos\fragmentos-estatuto.json:2000:      "id": 
+"104-2",
+  documentos\fragmentos-estatuto.json:2010:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:2011:      "contenido": 
+"por el Consejo Universitario 105 34. Evaluación 
+institucional: Es la valoración sobre el desempeño que se 
+realiza a una institución educativa. 35. Extensión 
+Universitaria: La Universidad participa en la preservación de 
+la herencia social y cultural de la nación, para 
+enriquecerla, aprovecharla y difundirla, contribuyendo a la 
+formación del espíritu público. Esta Misión de la Universidad 
+se cumple mediante la Extensión Universitaria. Se trata de 
+acompañar al pueblo, las comunidades y organizaciones en sus 
+proyectos de vida y de Nación. F) 36. Fondo Patrimonial: Es 
+un instrumento para recabar aportes financieros y 
+capitalizarlos de manera perpetua, usando sólo los beneficios 
+derivados de las inversiones contempladas en el reglamento 
+correspondiente, con la finalidad de de - sarrollar 
+actividades académicas preestablecidas y contribuir a la 
+estabi - lidad financiera de programas específicos y de toda 
+la Institución. 37."
+  documentos\fragmentos-estatuto.json:2012:    },
+  documentos\fragmentos-estatuto.json:2013:    {
+  documentos\fragmentos-estatuto.json:2014:      "id": 
+"105-2",
+  documentos\fragmentos-estatuto.json:2024:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:2025:      "contenido": 
+"106 Glosario Aprobado 38. Función Académica: Es la función 
+de docencia, investigación y extensión, que se lleva a cabo, 
+fundamentalmente, a través de las Vicerrectorías, Facultades, 
+Recintos, Centros y Subcentros. G) 39. Grado: Corresponde a 
+los estudios de tercer nivel con una duración mínima de ocho 
+semestres académicos, con la finalidad de graduar 
+profesionales de sólida formación en un área del 
+conocimiento, que conduce a la obtención de un título de 
+Licenciado, Ingeniero, Arquitecto, Médico, Odontólogo, 
+Veterinario u otros semejantes, que le otorgue el derecho a 
+ejercer o tramitar el ejercicio legal de una profesión. I) 
+40. Ingeniero: Titulo de grado que requiere una carga 
+académica superior a la carga académica requierida para la 
+obtención del titulo de licenciatura. L) 41. Libertad de 
+Cátedra: Derecho de opinión y reflexión científica ejercido 
+por el profesor o profe - sora en el cumplimiento del 
+programa académico aprobado por la Univer -"
+  documentos\fragmentos-estatuto.json:2026:    },
+  documentos\fragmentos-estatuto.json:2027:    {
+  documentos\fragmentos-estatuto.json:2028:      "id": 
+"107-1",
+  documentos\fragmentos-estatuto.json:2052:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:2053:      "contenido": 
+"por el Consejo Universitario 109 P) 51. Personal Académico: 
+Se refiere al personal docente, de investigación y de 
+extensión de la Uni - versidad. 52. Políticas: Comprende las 
+directivas generales que han de orientar la acción educativa, 
+los objetivos derivados y el orden de prioridades, en cuanto 
+a los fines que debe cumplir la educación como institución 
+social, inspirada en el sistema de valores de la sociedad. Al 
+nivel más general contienen principalmente: a) Una 
+formulación de los fines y objetivos de la educación que 
+refleja la filosofía y la política educativa del Estado; b) 
+Un Plan de Estudio; c) Un conjunto de progra - mas o cursos 
+de estudio; y d) Instrucciones o guías metodológicas 
+generales o específicas para los maestros y maestras. 53. 
+Posgrado: Corresponde a los estudios de cuarto nivel, que 
+tienen como requisito haber obtenido un título de grado, con 
+el objetivo de preparar recursos humanos para la docencia, la 
+investigación y el trabajo especializado. 54. Profesor en 
+Servicio Activo: Es el profesor que pertenece a la Carrera 
+Académica por haber alcanzado la categoría de Adscrito, y 
+realiza una función académica."
+  documentos\fragmentos-estatuto.json:2054:    },
+  documentos\fragmentos-estatuto.json:2055:    {
+  documentos\fragmentos-estatuto.json:2056:      "id": 
+"109-2",
+  documentos\fragmentos-estatuto.json:2066:      
+"parteArticulo": 1,
+> documentos\fragmentos-estatuto.json:2067:      "contenido": 
+"110 Glosario Aprobado R) 56. Reelección: Una segunda 
+elección en el mismo cargo, inmediatamente después de la 
+primera elección. Entendida de esta manera, la reelección 
+está prohibida por el Estatuto Orgánico de la UASD para todos 
+los cargos electivos. 57. Reglamento: Declaración explícita 
+que define la práctica y el procedimiento que ha de seguirse 
+en la acción individual y colectiva dentro de una 
+organización. 58. Rendición de cuentas: Es la presentación y 
+publicación de un informe escrito sobre la gestión realizada 
+por un funcionario, organismo o institución pública, a partir 
+de los planes, proyectos y compromisos contraídos, con la 
+finalidad de faci - litar el control de la gestión pública 
+por parte de los ciudadanos y ciuda - danas. 59. Reválida: Es 
+la equivalencia de un título profesional o grado académico 
+otorgado por una universidad o instituto de educación 
+superior extranjero legal - mente establecido, con el 
+respectivo título profesional concedido por la Universidad, 
+previa aprobación de los requisitos establecidos. 60."
+  documentos\fragmentos-estatuto.json:2068:    },
+  documentos\fragmentos-estatuto.json:2069:    {
+  documentos\fragmentos-estatuto.json:2070:      "id": 
+"110-2",
+
+
