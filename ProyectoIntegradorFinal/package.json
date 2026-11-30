@@ -1,0 +1,18 @@
+{
+  "name": "laboratorio-programacion-iii-integrador",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Proyecto integrador web de Laboratorio de Lenguaje de Programacion III",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}

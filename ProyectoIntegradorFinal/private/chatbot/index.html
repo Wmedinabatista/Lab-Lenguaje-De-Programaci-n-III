@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Chatbot de consulta del Estatuto Orgánico de la Universidad Autónoma de Santo Domingo."
+    >
+
+    <title>Chatbot - Estatuto Orgánico UASD</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-content">
+            <h1>Chatbot del Estatuto Orgánico UASD</h1>
+            <p>
+                Asistente virtual para consultar el Estatuto Orgánico
+                de la Universidad Autónoma de Santo Domingo.
+            </p>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <section class="suggestions-section">
+            <h2>Preguntas sugeridas</h2>
+
+            <p>
+                Selecciona una pregunta para consultar información
+                sobre el Estatuto Orgánico.
+            </p>
+
+            <div class="suggested-questions">
+
+                <button class="suggested-question" data-question="¿Qué es la UASD?">
+                    ¿Qué es la UASD?
+                </button>
+
+                <button class="suggested-question" data-question="¿Cuál es la misión de la UASD?">
+                    ¿Cuál es la misión de la UASD?
+                </button>
+
+                <button class="suggested-question" data-question="¿Cuáles son los propósitos de la UASD?">
+                    ¿Cuáles son los propósitos de la UASD?
+                </button>
+
+                <button class="suggested-question" data-question="¿Cuáles son las funciones fundamentales de la UASD?">
+                    ¿Cuáles son las funciones fundamentales de la UASD?
+                </button>
+
+                <button class="suggested-question" data-question="¿En qué consiste la autonomía de la UASD?">
+                    ¿En qué consiste la autonomía de la UASD?
+                </button>
+
+                <button class="suggested-question" data-question="¿Cuáles son los principios fundamentales de la UASD?">
+                    ¿Cuáles son los principios fundamentales de la UASD?
+                </button>
+
+                <button class="suggested-question" data-question="¿Cómo está organizada la UASD?">
+                    ¿Cómo está organizada la UASD?
+                </button>
+
+                <button class="suggested-question" data-question="¿Cuáles son los organismos de gobierno de la UASD?">
+                    ¿Cuáles son los organismos de gobierno de la UASD?
+                </button>
+
+                <button class="suggested-question" data-question="¿Qué es el Claustro Mayor y cuáles son sus funciones?">
+                    ¿Qué es el Claustro Mayor?
+                </button>
+
+                <button class="suggested-question" data-question="¿Qué es el Claustro Menor?">
+                    ¿Qué es el Claustro Menor?
+                </button>
+
+                <button class="suggested-question" data-question="¿Qué es el Consejo Universitario y cuáles son sus funciones?">
+                    ¿Qué es el Consejo Universitario?
+                </button>
+
+                <button class="suggested-question" data-question="¿Cuáles son las funciones del rector de la UASD?">
+                    ¿Cuáles son las funciones del rector?
+                </button>
+
+                <button class="suggested-question" data-question="¿Cuáles son las funciones de los vicerrectores?">
+                    ¿Cuáles son las funciones de los vicerrectores?
+                </button>
+
+                <button class="suggested-question" data-question="¿Qué son las facultades de la UASD?">
+                    ¿Qué son las facultades?
+                </button>
+
+                <button class="suggested-question" data-question="¿Cómo están organizadas las facultades?">
+                    ¿Cómo están organizadas las facultades?
+                </button>
+
+                <button class="suggested-question" data-question="¿Qué es el Consejo Directivo de una Facultad?">
+                    ¿Qué es el Consejo Directivo de una Facultad?
+                </button>
+
+                <button class="suggested-question" data-question="¿Cuáles son las funciones de los decanos?">
+                    ¿Cuáles son las funciones de los decanos?
+                </button>
+
+                <button class="suggested-question" data-question="¿Qué son las escuelas universitarias?">
+                    ¿Qué son las escuelas universitarias?
+                </button>
+
+                <button class="suggested-question" data-question="¿Cuáles son las funciones de los directores de escuela?">
+                    ¿Cuáles son las funciones de los directores de escuela?
+                </button>
+
+                <button class="suggested-question" data-question="¿Qué son los recintos universitarios?">
+                    ¿Qué son los recintos universitarios?
+                </button>
+
+                <button class="suggested-question" data-question="¿Quiénes forman parte del personal docente?">
+                    ¿Quiénes forman parte del personal docente?
+                </button>
+
+                <button class="suggested-question" data-question="¿Cuáles son los derechos del personal docente?">
+                    ¿Cuáles son los derechos del personal docente?
+                </button>
+
+                <button class="suggested-question" data-question="¿Cuáles son los deberes del personal docente?">
+                    ¿Cuáles son los deberes del personal docente?
+                </button>
+
+                <button class="suggested-question" data-question="¿Quiénes son considerados estudiantes de la UASD?">
+                    ¿Quiénes son considerados estudiantes?
+                </button>
+
+                <button class="suggested-question" data-question="¿Cuáles son los derechos de los estudiantes?">
+                    ¿Cuáles son los derechos de los estudiantes?
+                </button>
+
+                <button class="suggested-question" data-question="¿Cuáles son los deberes de los estudiantes?">
+                    ¿Cuáles son los deberes de los estudiantes?
+                </button>
+
+                <button class="suggested-question" data-question="¿Cómo se establece la representación estudiantil en la UASD?">
+                    ¿Cómo se establece la representación estudiantil?
+                </button>
+
+                <button class="suggested-question" data-question="¿Qué establece el Estatuto sobre la investigación?">
+                    ¿Qué establece sobre la investigación?
+                </button>
+
+                <button class="suggested-question" data-question="¿Qué establece el Estatuto sobre los estudios de posgrado?">
+                    ¿Qué establece sobre los estudios de posgrado?
+                </button>
+
+                <button class="suggested-question" data-question="¿Qué es la extensión universitaria?">
+                    ¿Qué es la extensión universitaria?
+                </button>
+
+                <button class="suggested-question" data-question="¿Qué establece el Estatuto sobre el bienestar universitario?">
+                    ¿Qué establece sobre el bienestar universitario?
+                </button>
+
+                <button class="suggested-question" data-question="¿Qué establece el Estatuto sobre el régimen disciplinario?">
+                    ¿Qué establece sobre el régimen disciplinario?
+                </button>
+
+                <button class="suggested-question" data-question="¿Cómo se administran los bienes de la UASD?">
+                    ¿Cómo se administran los bienes de la UASD?
+                </button>
+
+                <button class="suggested-question" data-question="¿Cuáles son las responsabilidades de las autoridades universitarias?">
+                    ¿Cuáles son las responsabilidades de las autoridades universitarias?
+                </button>
+
+                <button class="suggested-question" data-question="¿Qué establece el Estatuto sobre la estructura académica de la UASD?">
+                    ¿Qué establece sobre la estructura académica?
+                </button>
+
+            </div>
+        </section>
+
+        <section class="chat-section">
+            <div class="chat-header">
+                <div>
+                    <h2>Asistente virtual</h2>
+                    <p>Consulta el Estatuto Orgánico de la UASD.</p>
+                </div>
+
+                <button id="clear-chat" type="button">
+                    Limpiar conversación
+                </button>
+            </div>
+
+            <div
+                id="chat-messages"
+                class="chat-messages"
+                aria-live="polite"
+                aria-label="Conversación con el asistente"
+            ></div>
+
+            <form id="chat-form" class="chat-form">
+                <input
+                    type="text"
+                    id="user-input"
+                    name="pregunta"
+                    placeholder="Escribe tu pregunta sobre el Estatuto..."
+                    maxlength="1000"
+                    autocomplete="off"
+                    required
+                >
+
+                <button id="send-button" type="submit">
+                    Enviar
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>
+            Proyecto académico - Laboratorio de Lenguaje de Programación III
+        </p>
+        <p>
+            Universidad Autónoma de Santo Domingo (UASD)
+        </p>
+    </footer>
+
+    <script src="js/chat.js?v=3"></script>
+</body>
+</html>
