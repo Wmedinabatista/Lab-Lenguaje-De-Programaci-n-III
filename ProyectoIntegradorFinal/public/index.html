@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Proyecto integrador de Laboratorio de Lenguaje de Programación III.">
+  <title>Proyecto Integrador | Laboratorio de Programación III</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/app.js" defer></script>
+</head>
+<body>
+  <section id="login-screen" class="login-screen">
+    <div class="login-art" aria-hidden="true">
+      <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+      <div class="art-core"><span>LP</span></div>
+      <div class="art-caption"><span class="eyebrow">PROYECTO ACADÉMICO</span><h2>Un solo espacio.<br>17 ejercicios integrados.</h2><p>Laboratorio de Lenguaje de Programación III</p></div>
+    </div>
+    <div class="login-panel">
+      <div class="login-brand"><span class="brand-mark">L3</span><span>Laboratorio <b>III</b></span></div>
+      <div class="login-copy"><span class="eyebrow">PLATAFORMA INTEGRADORA</span><h1>Bienvenido/a</h1><p>Inicia sesión para acceder al proyecto y sus ejercicios.</p></div>
+      <form id="login-form" class="login-form">
+        <label for="usuario">Usuario</label>
+        <div class="input-wrap"><span class="input-icon">◎</span><input id="usuario" name="usuario" autocomplete="username" placeholder="Escribe tu usuario" required></div>
+        <label for="password">Contraseña</label>
+        <div class="input-wrap"><span class="input-icon">⌑</span><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Escribe tu contraseña" required><button class="show-password" type="button" id="toggle-password" aria-label="Mostrar contraseña">◉</button></div>
+        <p id="login-error" class="form-message" role="alert"></p>
+        <button class="button button-primary button-wide" type="submit"><span>Entrar al sistema</span><span>→</span></button>
+      </form>
+      <p class="login-foot">Acceso académico · Uso demostrativo</p>
+    </div>
+  </section>
+
+  <div id="app-shell" class="app-shell" hidden>
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-brand"><span class="brand-mark">L3</span><div><strong>Laboratorio III</strong><small>Proyecto integrador</small></div><button id="close-sidebar" class="icon-button mobile-only" aria-label="Cerrar menú">×</button></div>
+      <div class="sidebar-label">NAVEGACIÓN PRINCIPAL</div>
+      <nav id="exercise-menu" class="exercise-menu" aria-label="Ejercicios del proyecto"></nav>
+      <div class="sidebar-bottom"><div class="secure-note"><span class="secure-dot"></span><div><b>Sesión protegida</b><small>Acceso autenticado</small></div></div><button id="logout-button" class="logout-button"><span>↪</span> Cerrar sesión</button></div>
+    </aside>
+    <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-left"><button id="open-sidebar" class="icon-button mobile-only" aria-label="Abrir menú">☰</button><div class="breadcrumb"><span>Proyecto integrador</span><span class="crumb-separator">/</span><b id="current-crumb">Inicio</b></div></div>
+        <div class="topbar-right"><span class="semester-pill"><span></span> Laboratorio de Programación III</span><div class="user-chip"><span class="user-avatar">P</span><span id="current-user">Profesor</span></div></div>
+      </header>
+      <section id="content-area" class="content-area" tabindex="-1">
+        <div class="welcome-head"><div><span class="eyebrow">ESPACIO DE APRENDIZAJE</span><h1>Proyecto integrador</h1><p>Los ejercicios de la asignatura, organizados en el mismo orden de los mandatos.</p></div><div class="welcome-icon">✦</div></div>
+        <div class="overview-strip"><div><strong>17</strong><span>Ejercicios integrados</span></div><div><strong>01</strong><span>Menú dinámico JSON</span></div><div><strong>CRUD</strong><span>Base de datos SQLite</span></div><div><strong>Web</strong><span>Acceso desde navegador</span></div></div>
+        <div class="section-heading"><div><span class="eyebrow">CONTENIDO DEL PROYECTO</span><h2>Selecciona un ejercicio</h2></div><span class="order-note">Orden original del PDF</span></div>
+        <div id="home-grid" class="home-grid"></div>
+      </section>
+      <footer class="app-footer"><span>Laboratorio de Lenguaje de Programación III</span><span>Proyecto integrador académico</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

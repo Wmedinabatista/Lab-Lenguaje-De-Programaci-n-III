@@ -1,0 +1,118 @@
+{
+  "menu": [
+    {
+      "id": "01",
+      "title": "Opinión sobre Arquitectura de Aplicaciones Web",
+      "type": "pdf",
+      "resource": "/originales/Opinion Arquitectura De Aplicaciones Web.PDF",
+      "description": "Documento de opinión personal sobre el material de Arquitectura de Aplicaciones Web."
+    },
+    {
+      "id": "02",
+      "title": "Página Web Personal en HTML",
+      "type": "html",
+      "resource": "/originales/Crear una Página Web Personal en HTML/index.html",
+      "description": "Página personal original con datos biográficos, asignaturas, horario y contacto."
+    },
+    {
+      "id": "03",
+      "title": "Biografía y Horario de Clases",
+      "type": "html",
+      "resource": "/originales/Crear página HTML Plain, con su Biografía (Incluir foto) y Horario de Clases en formato tabla/index.html",
+      "description": "Biografía organizada por secciones y horario de clases en formato de tabla."
+    },
+    {
+      "id": "04",
+      "title": "102 Etiquetas HTML",
+      "type": "html",
+      "resource": "/originales/Crear una página web que muestre 102 Etiquetas HTML/102_Etiquetas_html.html",
+      "description": "Catálogo de 102 etiquetas HTML con descripción y ejemplo de uso."
+    },
+    {
+      "id": "05",
+      "title": "Banco Horizonte Dominicano",
+      "type": "html",
+      "resource": "/originales/Banco Horizonte Dominicano Web/Index.Html",
+      "description": "Sitio bancario académico original con menú, contenido y diseño responsive."
+    },
+    {
+      "id": "06",
+      "title": "Menú Dinámico con JSON — GameZone",
+      "type": "html",
+      "resource": "/originales/Crear menú dinámico utilizando una estructura de datos JSON, XML o GraphQL/GameZone/index.html",
+      "description": "Ejercicio original de menú dinámico, con opciones y submenús cargados desde JSON."
+    },
+    {
+      "id": "07",
+      "title": "Pruebas Automatizadas UI y API — Playwright",
+      "type": "playwright",
+      "description": "Catálogo Pokémon y pruebas automatizadas de interfaz y API. Incluye casos UI, validaciones HTTP/JSON, reporte y capturas."
+    },
+    {
+      "id": "08",
+      "title": "Pruebas BDD con Gherkin — GameVault",
+      "type": "gherkin",
+      "resource": "/originales/Pruebas BDD con Gherkin/index.html",
+      "description": "Tienda virtual de videojuegos de demostración con escenarios BDD para el carrito."
+    },
+    {
+      "id": "09",
+      "title": "Pruebas de Performance con k6",
+      "type": "k6",
+      "description": "Prueba de carga progresiva sobre JSONPlaceholder con métricas, umbrales, script y reporte."
+    },
+    {
+      "id": "10",
+      "title": "Resumen de XML y sus Usos",
+      "type": "pdf",
+      "resource": "/originales/Resumen De XML Y Sus Usos.PDF",
+      "description": "Investigación original sobre XML, sus características, ventajas, limitaciones y ejemplos."
+    },
+    {
+      "id": "11",
+      "title": "Resumen de JSON y sus Usos",
+      "type": "pdf",
+      "resource": "/originales/Resumen De JSON Y Sus Usos.PDF",
+      "description": "Investigación original sobre JSON, su estructura y uso en el intercambio de datos."
+    },
+    {
+      "id": "12",
+      "title": "Resumen de AJAX y su Funcionamiento",
+      "type": "pdf",
+      "resource": "/originales/Resumen De AJAX Y Sus Funcionamientos.PDF",
+      "description": "Investigación original sobre AJAX y la comunicación asíncrona entre navegador y servidor."
+    },
+    {
+      "id": "13",
+      "title": "Formulario Multipágina con Base de Datos",
+      "type": "contacts",
+      "description": "Versión web del sistema de gestión de contactos. Incluye asistente multipágina y operaciones CRUD persistidas en SQLite."
+    },
+    {
+      "id": "14",
+      "title": "Modelo Vista Controlador — MVC",
+      "type": "pdf",
+      "resource": "/originales/Investigación De Modelo Vista Controlador MVC.PDF",
+      "description": "Investigación sobre el origen, componentes, evolución y uso actual del patrón MVC."
+    },
+    {
+      "id": "15",
+      "title": "Servicio Web para Validar Cédula — Módulo 10",
+      "type": "cedula",
+      "description": "Versión web del servicio original en C# que valida cédulas dominicanas con el algoritmo módulo 10."
+    },
+    {
+      "id": "16",
+      "title": "Spring Framework",
+      "type": "pdf",
+      "resource": "/originales/Investigación De Las Funcionalidades Del Spring Framework.PDF",
+      "description": "Investigación original sobre Spring Framework y sus módulos principales."
+    },
+    {
+      "id": "17",
+      "title": "Chatbot del Estatuto Orgánico UASD",
+      "type": "chatbot",
+      "description": "Chatbot de consulta basado en el Estatuto Orgánico de la UASD, con preguntas sugeridas, recuperación documental y generación mediante Ollama."
+    }
+  ]
+}
